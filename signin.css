@@ -1,0 +1,52 @@
+
+    body {
+      background-color: #121212;
+      color: white;
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .signin-container {
+      background-color: #1e1e1e;
+      padding: 40px;
+      border-radius: 10px;
+      width: 320px;
+      box-shadow: 0 0 10px #000;
+    }
+
+    .signin-container h2 {
+      text-align: center;
+      color: #1DB954;
+      margin-bottom: 30px;
+    }
+
+    .signin-container input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .signin-container button {
+      width: 100%;
+      padding: 12px;
+      background-color: #1DB954;
+      color: black;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .signin-container .login-link {
+      margin-top: 20px;
+      text-align: center;
+      color: #1DB954;
+      cursor: pointer;
+    }
+  

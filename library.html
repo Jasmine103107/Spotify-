@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Spotify_App_Logo.svg/800px-Spotify_App_Logo.svg.png">
+    <title>Spotify Library</title>
+    <link rel="stylesheet" href="library.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Spotify_App_Logo.svg/800px-Spotify_App_Logo.svg.png" class="logo">
+        <h2>Spotify</h2> -->
+        <ul>
+            <li><img src="https://i.pinimg.com/564x/31/85/63/318563c6ce21c95382edbda838507fd8.jpg"><a href="./home.html">Home</a></li> 
+            <!-- <li><img src="https://cdn3.emoji.gg/emojis/3421-spotify-search.png" width="64px" height="64px" alt="Spotify_Search"><a href="search.html">Search</a></li> -->
+            <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK1yNQtSoJTiIGd_5B_JYfTTH9M-Cho47QK0fzsF2cbon63GVy6_giL1f0aD6RRjg_N6I&usqp=CAU"><a href="./library.html">Library</a></li>
+            <li><img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8470d229cb865e8d81cdce0889"><a href="liked.html">Liked Songs</a> </li>
+        </ul>
+    </div>
+
+    <!-- search bar -->
+    <div class="search-bar">
+        <input type="text" placeholder="Search for songs, artists, or albums..."> 
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+        <div class="library-header">
+            <h2>Your Library</h2>
+            <button class="btn">+ Add</button>
+        </div>
+
+        <div class="library-grid">
+            
+            <div class="card" onclick="playSong('assets/images/music-cover.jpg')">
+                <img src="https://i.mydramalist.com/0DEDe_4f.jpg" class="cover" alt="The Curse of Saree" />
+                <h3>The Curse of Saree</h3>
+                <p>Phakin Khamwilaisak</p>
+            </div>
+
+            <div class="card" onclick="playSong('the legend of shushan.mp3')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ6Fdch-Bupfza8sqwXHBqknRXcBhRrt98DA&s" class="cover" alt="The Legend of Shushan" />
+                <h3>The Legend of Shushan</h3>
+                <p>Tsai Chih chim</p></li>
+            </div>
+
+
+            <div class="card" onclick="playSong('assets/images/music-cover.jpg')">
+                <img src="https://dispatch.cdnser.be/cms-content/uploads/2023/08/24/d5e08167-4d43-468a-8e55-6a05b5b41556.png" class="cover" alt="Seven" />
+                <h3>Seven</h3>
+                <p>JK</p>
+            </div>
+
+            <div class="card" onclick="playSong('Oo Antava Oo Oo Antava.mp3')">
+                <img src="https://i.pinimg.com/736x/15/c4/9f/15c49f84e372b4e44a53f38505d1123a.jpg" class="cover" alt="oo antava mawa" />
+                <h3>Oo Antava Mawa</h3>
+                <p>Indravathi Chauhan</p>
+            </div>
+
+            <div class="card">
+                <img src="https://www.iqlikmovies.com/modules/gallery/galleries/Movies/Muni%203%20Ganga/photos/thumbs/Muni%203%20Ganga%20Photos_iqlik123iqlik8C4C56-944F1A.jpg" class="cover" alt="Ra Ra Na Veera" />
+                <h3>Ra Ra Na Veera</h3>
+                <p>K. Chandralekha</p>
+            </div>
+
+            <div class="card" onclick="playSong('assets/images/music-cover.jpg')">
+                <img src="https://a10.gaanacdn.com/gn_img/song/6Zxb2r7b9w/xb2kGyPOK9/size_m_1596276066.webp" class="cover" alt="Dil Ko Rafu Karr Lei" />
+                <h3>Dil Ko Karaar Aaya</h3>
+                <p>Yasser Desai</p>
+            </div>
+
+            <div class="card" onclick="playSong('assets/images/music-cover.jpg')">
+                <img src="https://i1.sndcdn.com/artworks-000018207161-i3vocy-t500x500.jpg" class="cover" alt="Mayya Mayya" />
+                <h3>Mayya Mayya</h3>
+                <p> A. R. Rahman</p>
+            </div>
+
+            <div class="card" onclick="playSong('assets/images/music-cover.jpg')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUexT-zOpqucNFr-YNayVJtwjrIsAnlyil8A&s" class="cover" alt="Fly" />
+                <h3>Fly</h3>
+                <p>Badshah </p>
+            </div>
+
+            <div class="card" onclick="playSong('assets/images/music-cover.jpg')">
+                <img src="https://i.ytimg.com/vi/DVswJyheZQk/sddefault.jpg?v=689c7148" class="cover" alt="Bullet" />
+                <h3>Bullet</h3>
+                <p>Mangli</p>
+            </div>
+
+            <div class="card" onclick="playSong('assets/images/music-cover.jpg')">
+                <img src="https://c.saavncdn.com/628/Humshakals-Hindi-2014-20190618081734-500x500.jpg" class="cover" alt="Hum Pagal Nahin Hai" />
+                <h3>Hum Pagal Nahin Hai</h3>
+                <p>Himesh Reshammiya</p>
+            </div>
+
+            <div class="card" onclick="playSong('assets/images/music-cover.jpg')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTphtVr35t5P2zX-sBoWLRwN2SARxCKGiXLVuiFTQ6_uoAcB3SOv7UdORzIT5u4yWa4ScM&usqp=CAU" class="cover" alt="Dilbar" />
+                <h3>Dilbar</h3>
+                <p>Neha Kakkar</p>
+            </div>
+
+            <div class="card" onclick="playSong('assets/images/music-cover.jpg')">
+                <img src="https://m.media-amazon.com/images/M/MV5BZWI2NmE4MWItMWQ3NS00M2VjLWE0MjktN2I0Nzg4OWZlMjgyXkEyXkFqcGc@._V1_.jpg" class="cover" alt="Classic Again" />
+                <h3>Classic Again</h3>
+                <p>Thitipoom Techaapaikhun</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="music-player">
+    <audio id="audio-player" controls autoplay></audio>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

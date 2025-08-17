@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify - Liked Songs</title>
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Spotify_App_Logo.svg/800px-Spotify_App_Logo.svg.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="liked.css">
+  <div class="header">
+
+    <div class="cover">
+      <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8470d229cb865e8d81cdce0889">
+    </div>
+
+    <!-- 3,8,9,12,14,22,27,31,54,57,58 -->
+
+    <div class="playlist-info">
+      <p>Playlist</p>
+      <h1>Liked Songs</h1>
+      <p>Jasmine • 107 songs</p>
+    </div>
+  </div>
+
+    <div class="controls">
+        <!-- <button id="playBtn">▶</button> -->
+        <button id="playBtn"><i class="fas fa-play"></i></button>
+
+        <i class="fas fa-random control-icon"></i>  <!-- Shuffle -->
+        <i class="fas fa-arrow-down control-icon"></i>  <!-- Download -->
+  
+        <div class="search-bar">
+            <input type="text" placeholder="Search for songs">
+        </div>
+    </div>
+
+  <div class="song-list">
+    <table>
+      <thead>
+
+        <tr>
+          <th>#</th>
+          <th>Title</th>
+          <th>Album</th>
+          <th>Date added▿</th>
+          <th>⏱</th>
+        </tr>
+
+      </thead>
+
+      <tbody>
+        <tr onclick="playSong('song1.mp3')">
+
+            <!-- s1 -->
+          <td>1</td>
+          <td>
+            <div class="song-info">
+              <img src="https://m.media-amazon.com/images/M/MV5BYmVlM2Q2NTYtMzc0NS00M2MxLWE4ODgtNWI0YzEwYTBlYzY4XkEyXkFqcGc@._V1_.jpg" alt="Cover 1">
+              <span>สิเน่หาส่าหรี (คำสาปของผ้าซารี)</span>
+            </div>
+          </td>
+          <td>เทราแวมป์และทรังค์-singer</td>
+          <td>18 hours ago</td>
+          <td>4:49</td>
+        </tr>
+
+        <!-- s2 -->
+        <tr onclick="playSong('song2.mp3')">
+          <td>2</td>
+          <td>
+            <div class="song-info">
+              <img src="https://c.saavncdn.com/405/Oh-Mama-TETEMA-Hindi-2025-20250801191021-500x500.jpg" alt="Cover 2">
+              <span>Oh Mama! TETEMA (Rayvanny...</span>
+            </div>
+          </td>
+          <td>Oh Mama! TETEMA</td>
+          <td>3 days ago</td>
+          <td>3:14</td>
+        </tr>
+
+        <!-- s3 -->
+        <tr onclick="playSong('chuttamalle.mp3')">
+          <td>3</td>
+          <td>
+            <div class="song-info">
+              <img src="https://c.saavncdn.com/411/Chuttamalle-From-Devara-Part-1-Telugu-2024-20240805181008-500x500.jpg" alt="Cover 3">
+              <span>Chuttamalle (Shilpa...</span>
+            </div>
+          </td>
+          <td>Devara</td>
+          <td>5 days ago</td>
+          <td>3:42</td>
+        </tr>
+
+        <!-- s4 -->
+        <tr onclick="playSong('song4.mp3')">
+          <td>4</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2737e27c3cf2c6f9dbe03c69074" alt="Cover 4">
+              <span>Uyi Amma - from "Azaad"</span>
+            </div>
+          </td>
+          <td>Uyi Amma (from "Azaad")</td>
+          <td>6 days ago</td>
+          <td>4:14</td>
+        </tr>
+
+        <!-- s5 -->
+        <tr onclick="playSong('song5.mp3')">
+          <td>5</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2739acc843616b7226a85f201db" alt="Cover 5">
+              <span>Dil Ko Karaar Aaya (Yasser Desai...</span>
+            </div>
+          </td>
+          <td>Sukoon</td>
+          <td>1 week ago</td>
+          <td>3:51</td>
+        </tr>
+
+        <!-- s6 -->
+        <tr onclick="playSong('song3.mp3')">
+          <td>6</td>
+          <td>
+            <div class="song-info">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXPcwjjS2JmXNHKoNU2USIJKWnqGpKUoTbGg&s" alt="Cover 3">
+              <span>Reppakelaa Vodhaarpu (Shakthi...</span>
+            </div>
+          </td>
+          <td>Ganga</td>
+          <td>1 week ago</td>
+          <td>3:59</td>
+        </tr>
+
+        <!-- s7 -->
+        <tr onclick="playSong('song7.mp3')">
+          <td>7</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2730504fdf58bae8cd52dd13047" alt="Cover 3">
+              <span>Mayya Mayya (Chinmayi...</span>
+            </div>
+          </td>
+          <td>Gurukanth</td>
+          <td>Apr27,2025</td>
+          <td>6:04</td>
+        </tr>
+
+        <tr onclick="playSong('tum todo na.mp3')">
+          <td>8</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273a4686f3b95e096ba4ce53f83" alt="Cover 3">
+              <span>Tum Todo Na (Male)</span>
+            </div>
+          </td>
+          <td>I</td>
+          <td>Apr17,2025</td>
+          <td>5:49</td>
+        </tr>
+
+        <tr onclick="playSong('Oo Antava Oo Oo Antava.mp3')">
+          <td>9</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e02ad3bc681f22d0333fbd5c425" alt="Cover 3">
+              <span>Oo Antava Oo Oo Antava..</span>
+            </div>
+          </td>
+          <td>Pushpa</td>
+          <td>Apr7,2025</td>
+          <td>12:42</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>10</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273aea0d98794e91056c608e069" alt="Cover 3">
+              <span>Moral of the Story (Ashe)</span>
+            </div>
+          </td>
+          <td>Moral of the Story</td>
+          <td>Apr5, 2025</td>
+          <td>3:21</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>11</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273fbe48b94599ce2f7893df730" alt="Cover 3">
+              <span>Nuvve Nuvve Kavalantundi</span>
+            </div>
+          </td>
+          <td>Nuvve Nuvve</td>
+          <td>Apr4, 2025</td>
+          <td>4:47</td>
+        </tr>
+
+        <tr onclick="playSong('dil mein chhupa lungaa.mp3')">
+          <td>12</td>
+          <td>
+            <div class="song-info">
+              <img src="https://stat4.bollywoodhungama.in/wp-content/uploads/2016/11/PE1A3916-iloveimg-converted.jpg" alt="Cover 3">
+              <span>Dil Mein Chhupa Lunga</span>
+            </div>
+          </td>
+          <td>Wajah Tum Ho</td>
+          <td>Mar27,2025</td>
+          <td>5:31</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>13</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2731fed4c9610892c1eb7303b20" alt="Cover 3">
+              <span>Hum Pagal Nahi Hai - Trendi...</span>
+            </div>
+          </td>
+          <td>Trending Bollywood(1Min...</td>
+          <td>Mar22, 2025</td>
+          <td>1:14</td>
+        </tr>
+
+        <tr onclick="playSong('the legend of shushan.mp3')">
+          <td>14</td>
+          <td>
+            <div class="song-info">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ6Fdch-Bupfza8sqwXHBqknRXcBhRrt98DA&s" alt="Cover 3">
+              <span>The Legend of Shushan</span>
+            </div>
+          </td>
+          <td>Zu2 (Tsai Chih chim..</td>
+          <td>Mar17, 2025</td>
+          <td>3:42</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>15</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273c52900b39ef7ae005e6ec58d" alt="Cover 3">
+              <span>Saiyaara</span>
+            </div>
+          </td>
+          <td>Ek Tha Tiger</td>
+          <td>Mar7,2025</td>
+          <td>4:12</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>16</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2731081ea76dbe79c7f01b2e3bb" alt="Cover 3">
+              <span>Tu Hi Yaar Mera</span>
+            </div>
+          </td>
+          <td>Pati Patni Aur Woh...</td>
+          <td>Mar3,2025</td>
+          <td>12:02</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>17</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273d9cc24c0d415e40d5af3c8d5" alt="Cover 3">
+              <span>Kamli</span>
+            </div>
+          </td>
+          <td>Dhoom 3...</td>
+          <td>Feb27,2025</td>
+          <td>1:01</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>18</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273be59ee6ec9407779e9b0aa41" alt="Cover 3">
+              <span>Dhoom Machale (Pritam...</span>
+            </div>
+          </td>
+          <td>Dhoom..</td>
+          <td>Feb20,2025</td>
+          <td>3:02</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>19</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273b22e21de789378f223e1795f" alt="Cover 3">
+              <span>Chikni Chameli (Ajay-Atul.. </span>
+            </div>
+          </td>
+          <td>Chikni Chameli (From "Agneepath")</td>
+          <td>Feb17,2025</td>
+          <td>3:42</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>20</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e028335d4c9f1240433714f0a33" alt="Cover 3">
+              <span>Ringa (Devi sri prasa..</span>
+            </div>
+          </td>
+          <td>Aarya 2</td>
+          <td>Feb14,2025</td>
+          <td>3:42</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>21</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e0217db30ce3f081d6818a8ad49" alt="Cover 3">
+              <span>Dynamite</span>
+            </div>
+          </td>
+          <td>BTS</td>
+          <td>Feb3,2025</td>
+          <td>11:10</td>
+        </tr>
+
+        <tr onclick="playSong('Evarevaro.mp3')">
+          <td>22</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273fc5ec0b0ae47f9111fa528a9" alt="Cover 3">
+              <span>Evarevaro (Vishal Mis..</span>
+            </div>
+          </td>
+          <td>Animal (Telugu)</td>
+          <td>Jan31,2025</td>
+          <td>4:10</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>23</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273b270a0c7b06dc5a669ee03f1" alt="Cover 3">
+              <span>Ammayi (Raghav Chai..</span>
+            </div>
+          </td>
+          <td>Animal (Telugu)</td>
+          <td>Jan31,2025</td>
+          <td>4:07</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>24</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b27357cbf6f0891299fcf7cb4496" alt="Cover 3">
+              <span>Emitemitemo (Alphon..</span>
+            </div>
+          </td>
+          <td>Arjun Reddy</td>
+          <td>Jan27, 2025</td>
+          <td>12:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>25</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273006e0d5d5a2335fc53b29101" alt="Cover 3">
+              <span>Poolane Kunukeyamanta..</span>
+            </div>
+          </td>
+          <td>I-Manoharudu..</td>
+          <td>Jan17,2025</td>
+          <td>1:05</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>26</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b27357cbf6f0891299fcf7cb4496" alt="Cover 3">
+              <span>Telisiney Na Nuvvey..</span>
+            </div>
+          </td>
+          <td>Arjun Reddy</td>
+          <td>Jan7,2025</td>
+          <td>11:55</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>27</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e02cf1dcbbcfd277c72e9c7be92" alt="Cover 3">
+              <span>Choli Ke Peeche (From "Crew..</span>
+            </div>
+          </td>
+          <td>Crew</td>
+          <td>Dec31,2024</td>
+          <td>12:00</td>
+        </tr>
+
+        <tr onclick="playSong('sleepless princess.mp3')">
+          <td>28</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.pinimg.com/736x/13/dd/67/13dd67c9915c72775e94ec4e96db52cc.jpg" alt="Cover 3">
+              <span>Sleepless Princess (Nadexia_od..</span>
+            </div>
+          </td>
+          <td>Sleepless Princess</td>
+          <td>Dec28,2024</td>
+          <td>2:18</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>29</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273d968fd2fdfbaa622627c5ecf" alt="Cover 3">
+              <span>Tera Bin (Shani Arshad..</span>
+            </div>
+          </td>
+          <td>Tera Bin</td>
+          <td>Dec7,2024</td>
+          <td>7:24</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>30</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2734ba2466aa6c47a2a87afd079" alt="Cover 3">
+              <span>Yaar Naa Miley (From "Kick..</span>
+            </div>
+          </td>
+          <td>Yo Yo Honey Singh Is Back</td>
+          <td>Dec3,2024</td>
+          <td>3:57</td>
+        </tr>
+
+        <tr onclick="playSong('ippatikinka.mp3')">
+          <td>31</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273dc3363899817bb4a7d311246" alt="Cover 3">
+              <span>Ippatikinka</span>
+            </div>
+          </td>
+          <td>Pokiri</td>
+          <td>Nov29,2024</td>
+          <td>9:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>32</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i1.sndcdn.com/artworks-VlOe1z74TpwjfEdQ-dpRAFA-t1080x1080.jpg" alt="Cover 3">
+              <span>Sukoon</span>
+            </div>
+          </td>
+          <td>Hassan&Roshaan, Shae Gill..</td>
+          <td>Nov18,2024</td>
+          <td>8:42</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>33</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e0290d98409f70719daa0dc0421" alt="Cover 3">
+              <span>Bekhayali(From "Kabir Singh...</span>
+            </div>
+          </td>
+          <td>Kabir Singh</td>
+          <td>Nov7,2024</td>
+          <td>6:57</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>34</td>
+          <td>
+            <div class="song-info">
+              <img src="https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84996f63498e84187587378570" alt="Cover 3">
+              <span>Meem Se Mohabbat - Beqarrar Yeh Di...</span>
+            </div>
+          </td>
+          <td>Meem Se Mohabbat - Baat </td>
+          <td>Nov3,2024</td>
+          <td>3:51</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>35</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2734f61069fc7b840c5fe353a56" alt="Cover 3">
+              <span>Mujhe Pyaar Hua tha (Kaifi Khalil...</span>
+            </div>
+          </td>
+          <td>Mujhe Pyaar Hua tha (Original Soundtrack...</td>
+          <td>Oct31,2024</td>
+          <td>6:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>36</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e02ddee2c35ddb1317c24877919" alt="Cover 3">
+              <span>Dil Hi Tou Hai (Hassan Hayat Khan,Yashai...</span>
+            </div>
+          </td>
+          <td>Dil Hi Tou Hai (Original Motivation Soundtrack..</td>
+          <td>Oct30,2024</td>
+          <td>3:30</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>37</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i1.sndcdn.com/artworks-vaEoDJqNhtQAsutc-XdnM6g-t500x500.jpg" alt="Cover 3">
+              <span>Ibadat (Azaan Sami Khan..</span>
+            </div>
+          </td>
+          <td>Ibadat (Ishq-E-Laa)</td>
+          <td>Oct29,2024</td>
+          <td>4:29</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>38</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273a2f9f125d0f3271813443497" alt="Cover 3">
+              <span>Neetho Unte Chalu (Ramya Behara..</span>
+            </div>
+          </td>
+          <td>Ekkadiki Pothavu Chinnavada..</td>
+          <td>Oct7,2024</td>
+          <td>2:53</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>39</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i1.sndcdn.com/artworks-YSRay0qowSzXWs8s-eHnLNw-t1080x1080.jpg" alt="Cover 3">
+              <span>Jaffa</span>
+            </div>
+          </td>
+          <td>Jaffa (Ishq Hosh Akal....</td>
+          <td>Oct3,2024</td>
+          <td>1:15</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>40</td>
+          <td>
+            <div class="song-info">
+              <img src="https://m.media-amazon.com/images/M/MV5BMGFmYjI4MGMtM2QwNS00YjYzLThjMDYtNjA1NjJiNTE3YjZmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Cover 3">
+              <span>Kaffara (Shani Arshad...</span>
+            </div>
+          </td>
+          <td>Kaffara (Original Score...</td>
+          <td>Sep27,2024</td>
+          <td>2:07</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>41</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273e94212e841b6194441feed89" alt="Cover 3">
+              <span>Lut Gaye (Jubin Nautiyal, Tanishk Bagchi...</span>
+            </div>
+          </td>
+          <td>Lut Gaye</td>
+          <td>Sep17,2024</td>
+          <td>7:17</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>42</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e02f10e3f6d1630ed0b836856fb" alt="Cover 3">
+              <span>Rahmatun Lil Alamin (Alula Dan Aisy..</span>
+            </div>
+          </td>
+          <td>Rahmatun Lil Alamin (Acou...</td>
+          <td>Sep3,2024</td>
+          <td>3:03</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>43</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273f050a8752782bc2e2c7318ab">
+              <span>Pareshanura (Padmalatha, Vishu...</span>
+            </div>
+          </td>
+          <td>Dhruva</td>
+          <td>Aug31,2024</td>
+          <td>2:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>44</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273514f85f9035fe8b1fc12e4c3">
+              <span>Aa Ante (Malathi..</span>
+            </div>
+          </td>
+          <td>Aarya</td>
+          <td>Aug27,2024</td>
+          <td>5:06</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>45</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e028335d4c9f1240433714f0a33">
+              <span>Karige Loga (Devi Sri Prasad..</span>
+            </div>
+          </td>
+          <td>Aarya-2</td>
+          <td>Aug15,2024</td>
+          <td>6:04</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>46</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2738ae67a07d7f67544568510f0">
+              <span>Sawan Aaya Hai (Tony Kakkar...</span>
+            </div>
+          </td>
+          <td>Creature 3D</td>
+          <td>Aug3,2024</td>
+          <td>5:53</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>47</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e021b291d0933bd9890c1b354b7">
+              <span>Kurchi Madathapetti (Thaman...</span>
+            </div>
+          </td>
+          <td>GunturKaram</td>
+          <td>Jun25,2024</td>
+          <td>8:06</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>48</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273c2e4bdf899e82b91effff9f1">
+              <span>Kyaa Baat Haii 2.0</span>
+            </div>
+          </td>
+          <td>Kyaa Baat Haii 2.0</td>
+          <td>Jun12,2024</td>
+          <td>9:21</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>49</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e020fdb412097b068b00b03fd49">
+              <span>Kheech Meri Photo (Himesh Resham...</span>
+            </div>
+          </td>
+          <td>Sanam Teri Kasam</td>
+          <td>Jun5,2024</td>
+          <td>5:06</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>50</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e0248fdbaaff246c2c8a85c12ac">
+              <span>Kaatuka Kanule (G.V.Prakash,Dhee...</span>
+            </div>
+          </td>
+          <td>Aakaasam Nee Haddhu Raa..</td>
+          <td>May25,2024</td>
+          <td>11:25</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>51</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e022d293bc32fbebbc64e85b713">
+              <span>Suttamla Soosi (Yuvan Shan...</span>
+            </div>
+          </td>
+          <td>Gangs Of Godavari</td>
+          <td>May13,2024</td>
+          <td>4:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>52</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2739a0cfca9e6c069d1a53b962b">
+              <span>Dil Galti Kar Baitha Hai (Jubin Nauti...</span>
+            </div>
+          </td>
+          <td>Dil Galti Kar Baitha Hai</td>
+          <td>May1,2024</td>
+          <td>3:57</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>53</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273e637c7a5b78c855d55c608c2">
+              <span>Stay With Me (CHANYEOL, Punch...</span>
+            </div>
+          </td>
+          <td>Globin - Stay With Me</td>
+          <td>Apr23,2024</td>
+          <td>7:08</td>
+        </tr>
+
+        <tr onclick="playSong('love better than immortality.mp3')">
+          <td>54</td>
+          <td>
+            <div class="song-info">
+              <img src="https://m.media-amazon.com/images/M/MV5BYTlhMzk5MWUtYzU2ZS00NjA1LWIyZDYtNDVmMjViZDcwNjk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg">
+              <span>Love better than Immortality</span>
+            </div>
+          </td>
+          <td>Love better than Immortality - Li Hongyi</td>
+          <td>Apr20,2024</td>
+          <td>7:54</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>55</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.pinimg.com/736x/e9/b4/3b/e9b43badc984896c2d9c22e1e9c5d67c.jpg">
+              <span>The Legend Of White Snake - Wait a Thousand Years</span>
+            </div>
+          </td>
+          <td>The Legend Of White Snake</td>
+          <td>Apr11,2024</td>
+          <td>12:11</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>56</td>
+          <td>
+            <div class="song-info">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyVG-zcW9bvRhb91g9zsVL5kSs-uUXlefMCg&s">
+              <span>Ringa Ringa</span>
+            </div>
+          </td>
+          <td>Aarya-2</td>
+          <td>Apr2,2024</td>
+          <td>1:34</td>
+        </tr>
+
+        <tr onclick="playSong('sleepless princess.mp3')">
+          <td>57</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.pinimg.com/736x/13/dd/67/13dd67c9915c72775e94ec4e96db52cc.jpg">
+              <span>不眠的公主 - Yu Kewei n Henry Huo</span>
+            </div>
+          </td>
+          <td>不眠的公主</td>
+          <td>Mar22,2024</td>
+          <td>6:40</td>
+        </tr>
+
+        <tr onclick="playSong('gank ur heart.mp3')">
+          <td>58</td>
+          <td>
+            <div class="song-info">
+              <img src="https://bitsyfanyi.wordpress.com/wp-content/uploads/2020/05/gank07-e1590900007307.jpg?w=840">
+              <span>Gank Ur Heart - Wang Yi Bo</span>
+            </div>
+          </td>
+          <td>Gank Ur Heart</td>
+          <td>Mar19,2024</td>
+          <td>5:16</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>59</td>
+          <td>
+            <div class="song-info">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtJCkfyJUGx_mvN2nuFi4793q9fJ4cF0BJlg&s">
+              <span>Love 020 -Yang Yang</span>
+            </div>
+          </td>
+          <td>Love 020</td>
+          <td>Mar9,2024</td>
+          <td>11:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>60</td>
+          <td>
+            <div class="song-info">
+              <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84638daa6012ef4ea0e175d73a">
+              <span>神树之爱 - Will You Be My Love</span>
+            </div>
+          </td>
+          <td>神树之爱</td>
+          <td>Feb25,2024</td>
+          <td>3:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>61</td>
+          <td>
+            <div class="song-info">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiB7KVf7yvN0E1Hf1IgohocL6CnlMVMkWEWA&s">
+              <span>Seoul - 우리와 함께있어</span>
+            </div>
+          </td>
+          <td>Seoul</td>
+          <td>Feb14,2024</td>
+          <td>4:09</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>62</td>
+          <td>
+            <div class="song-info">
+              <img src="https://m.media-amazon.com/images/M/MV5BZjU2NDFkNGItYTI0ZC00ZjUxLTllYTMtMmJhYzUxYmM2OWRjXkEyXkFqcGc@._V1_.jpg">
+              <span>Be With You - Romance/Fantasy</span>
+            </div>
+          </td>
+          <td>Be With You</td>
+          <td>Feb3,2024</td>
+          <td>5:01</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>63</td>
+          <td>
+            <div class="song-info">
+              <img src="https://m.media-amazon.com/images/M/MV5BY2FkMDQxMWQtYjY5YS00NGI4LWJjMzItODlhMTI2NDAxMjg4XkEyXkFqcGc@._V1_.jpg">
+              <span>和你在一起 - Artist/Prof...</span>
+            </div>
+          </td>
+          <td>和你在一起</td>
+          <td>Jan29,2024</td>
+          <td>1:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>64</td>
+          <td>
+            <div class="song-info">
+              <img src="https://m.media-amazon.com/images/M/MV5BYWZiZTQ0ZTMtOTJhNC00NzIzLTlmNjgtZmRmZDc4NTVmNjlmXkEyXkFqcGc@._V1_.jpg">
+              <span>爱情是甜蜜的</span>
+            </div>
+          </td>
+          <td>爱情是甜蜜的</td>
+          <td>Jan10,2024</td>
+          <td>8:07</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>65</td>
+          <td>
+            <div class="song-info">
+              <img src="https://occ-0-8407-92.1.nflxso.net/dnm/api/v6/Z-WHgqd_TeJxSuha8aZ5WpyLcX8/AAAABSnA1LFFvE8HLk5aL55slF-sSs7Glte01IOi2q10ErSUQ2AWweYz2U-8s9OuAvYdxN8Pn7v67PzeG-9t6OXxUUD4LkdDGX61UoYz.jpg?r=c1b">
+              <span>谁统治世界 - martial artists, Hei Feng Xi and Bai Feng Xi</span>
+            </div>
+          </td>
+          <td>谁统治世界</td>
+          <td>Jan7,2024</td>
+          <td>7:24</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>66</td>
+          <td>
+            <div class="song-info">
+              <img src="https://m.media-amazon.com/images/M/MV5BN2MxNTY1MDMtNjRhYS00OWE1LTkzMTctYzUwOTQ4ZWY2YjI1XkEyXkFqcGc@._V1_.jpg">
+              <span>救赎之爱 - Love Of Redemission</span>
+            </div>
+          </td>
+          <td>救赎之爱</td>
+          <td>Jan5,2024</td>
+          <td>12:59</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>67</td>
+          <td>
+            <div class="song-info">
+              <img src="https://upload.wikimedia.org/wikipedia/en/6/61/Xiangmichenchen.jpg">
+              <span>Ashes of Love - 花之女神</span>
+            </div>
+          </td>
+          <td>Ashes of Love</td>
+          <td>Dec25,2023</td>
+          <td>12:25</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>68</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b27363ccc1b268875423a7e7e945">
+              <span>Manmadhan - Silambarasan TR..</span>
+            </div>
+          </td>
+          <td>Manmadhan</td>
+          <td>Dec19,2023</td>
+          <td>2:49</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>69</td>
+          <td>
+            <div class="song-info">
+              <img src="https://c.saavncdn.com/730/Kanchana-2011-500x500.jpg">
+              <span>Nalupu - Rita and Suchith Santoshan...</span>
+            </div>
+          </td>
+          <td>Kanchana (Nalupu....</td>
+          <td>Dec13,2023</td>
+          <td>4:10</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>70</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273ed656680374294d5217193fa">
+              <span>Butter - BTS</span>
+            </div>
+          </td>
+          <td>BTS</td>
+          <td>Dec3,2023</td>
+          <td>3:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>71</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273d0bd399956c598a23670ee50">
+              <span>Neelakashamlo - Sree Mani...</span>
+            </div>
+          </td>
+          <td>Neelakashamlo</td>
+          <td>Nov26,2023</td>
+          <td>7:05</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>72</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b27340ed2429b33f173ea6346287">
+              <span>Saami Saami - Sunidhi Chauhan, Devi Sri Prasad...</span>
+            </div>
+          </td>
+          <td>Pushpa</td>
+          <td>Nov17,2023</td>
+          <td>6:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>73</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i1.sndcdn.com/artworks-000053483207-begj0s-t1080x1080.jpg">
+              <span>Nagin Dance (From "Bajatey Raho")</span>
+            </div>
+          </td>
+          <td>Nagin Dance</td>
+          <td>Nov9,2023</td>
+          <td>9:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>74</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2738db7ed355656ec8d8bd4c2b5">
+              <span>Neethoney Dance - Hiphop Tamizha...</span>
+            </div>
+          </td>
+          <td>Dhruva</td>
+          <td>Oct31,2023</td>
+          <td>3:31</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>75</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d00001e020d7488116a7ff77f71553d69">
+              <span>Mei Banogi Kya - Rito Riba..</span>
+            </div>
+          </td>
+          <td>Mei Banogi Kya</td>
+          <td>Oct29,2023</td>
+          <td>5:02</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>76</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2738db7ed355656ec8d8bd4c2b5">
+              <span>Pareshanura - Padmalatha...</span>
+            </div>
+          </td>
+          <td>Dhruva</td>
+          <td>Oct19,2023</td>
+          <td>7:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>77</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b273bb068e8afc2f1799a459dac9">
+              <span>Most Wanted Abbayi (From "MLA")</span>
+            </div>
+          </td>
+          <td>Most Wanted Abbayi (From "MLA")</td>
+          <td>Oct5,2023</td>
+          <td>4:05</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>78</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b2738f89a24db2c00dde8554a279">
+              <span>Priyathama - S. P. Balasubrahmanyam, S. Janaki...</span>
+            </div>
+          </td>
+          <td>Majili</td>
+          <td>Sep17,2023</td>
+          <td>10:00</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>79</td>
+          <td>
+            <div class="song-info">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBuXyHajC2ODCrxr0cPfuWeUUne_Kq4iBe7blDN5v-U6Xo8c39lK3ZVVKjZSPZqUmlYrQ&usqp=CAU">
+              <span>Gone Girl (Soundtrack from the Motion Picture)</span>
+            </div>
+          </td>
+          <td>Gone Girl (Soundtrack from the Motion Picture)</td>
+          <td>Sep11,2023</td>
+          <td>7:12</td>
+        </tr>
+
+        <tr onclick="playSong('song3.mp3')">
+          <td>80</td>
+          <td>
+            <div class="song-info">
+              <img src="https://i.scdn.co/image/ab67616d0000b27305b3ca44c67b40e983179d1c">
+              <span>Fevicol Se (From "Dabangg 2")</span>
+            </div>
+          </td>
+          <td>Dabangg 2</td>
+          <td>Sep7,2023</td>
+          <td>12:00</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+  <audio id="audioPlayer"></audio>
+
+  <script>
+    const audio = document.getElementById("audioPlayer");
+    const playBtn = document.getElementById("playBtn");
+
+    function playSong(src) {
+      audio.src = src;
+      audio.play();
+      playBtn.textContent = "⏸";
+    }
+
+    playBtn.addEventListener("click", () => {
+      if (audio.paused) {
+        audio.play();
+        playBtn.textContent = "⏸";
+      } else {
+        audio.pause();
+        playBtn.textContent = "▶";
+      }
+    });
+//     const audio = document.getElementById("audioPlayer");
+// const playBtn = document.getElementById("playBtn");
+    const playIcon = playBtn.querySelector("i");
+
+    function playSong(src) {
+        audio.src = src;
+        audio.play();
+        playIcon.classList.remove("fa-play");
+        playIcon.classList.add("fa-pause");
+    }
+
+    playBtn.addEventListener("click", () => {
+        if (audio.paused) {
+        audio.play();
+        playIcon.classList.remove("fa-play");
+         playIcon.classList.add("fa-pause");
+    } else {
+        audio.pause();
+        playIcon.classList.remove("fa-pause");
+        playIcon.classList.add("fa-play");
+    }
+});
+
+  </script>
+
+  <div class="music-player">
+    <audio id="audio-player" controls autoplay></audio>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+

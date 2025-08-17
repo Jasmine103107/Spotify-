@@ -1,0 +1,160 @@
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    background-color: #121212;
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100vh;
+    position: fixed;
+}
+
+.sidebar h2 {
+    color: #1db954;
+    margin-bottom: 20px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 5px;
+    display: block;
+}
+
+.sidebar a:hover {
+    background-color: #282828;
+}
+
+/* Main Content */
+.main {
+    flex: 1;
+    padding: 20px;
+    margin-left: 220px;
+}
+
+/* Header */
+.library-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.btn {
+    background: #1db954;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Grid */
+.library-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    background: transparent;
+    padding: 6px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.card .cover {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.card h4 {
+    margin: 6px 0 2px;
+    font-size: 15px;
+}
+
+.card p {
+    margin: 0;
+    color: #b3b3b3;
+    font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .card .cover { width: 140px; height: 140px; }
+    .library-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+}
+
+
+.sidebar {
+  width: 200px;
+  height: 100vh;
+  background: #000;
+  position: fixed;
+  padding: 20px;
+}
+
+.sidebar img {
+  width: 40px;       /* fixed width */
+  height: 40px;      /* fixed height */
+  object-fit: contain; /* keeps image proportions */
+  display: block;    /* removes inline space */
+}
+
+
+.sidebar img.logo {
+  width: 150px;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 20px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar li img {
+  width: 20px;
+}
+
+.search-bar {
+    display: flex;
+    justify-content: center;  /* Centers horizontally */
+    margin-bottom: 30px;
+    margin-top: 70px;
+}
+
+.search-bar input {
+    width: 50%;               /* Adjust width to be smaller */
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    background-color: #f6f3f3;
+    color: #020202;
+    font-size: 14px;
+    text-align: left;       /* Centers text inside the input */
+}

@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spotify Clone - Home</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <!-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Spotify_App_Logo.svg/800px-Spotify_App_Logo.svg.png" class="logo"> -->
+    <ul>
+      <li><img src="https://i.pinimg.com/564x/31/85/63/318563c6ce21c95382edbda838507fd8.jpg"><a href="./home.html">Home</a></li> 
+      <!-- <li><img src="https://cdn3.emoji.gg/emojis/3421-spotify-search.png" width="64px" height="64px" alt="Spotify_Search"><a href="search.html">Search</a></li> -->
+      <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK1yNQtSoJTiIGd_5B_JYfTTH9M-Cho47QK0fzsF2cbon63GVy6_giL1f0aD6RRjg_N6I&usqp=CAU"><a href="./library.html">Library</a></li>
+      <li><img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8470d229cb865e8d81cdce0889"><a href="liked.html">Liked Songs</a> </li>
+      <li><a href="./signin.html">Sign In</a></li>
+      <li><a href="./login.html">Login</a></li>
+    </ul>
+  </div>
+
+  <!-- search bar -->
+  <div class="search-bar">
+    <!-- <img src="https://i.pinimg.com/564x/31/85/63/318563c6ce21c95382edbda838507fd8.jpg"> -->
+    <input type="text" placeholder="Search for songs, artists, or albums..."> 
+  </div>
+
+  <!-- Section 1 -->
+  <div class="main-content">
+    <h1>안녕 재스민</h1>
+    <h2>Picked for uhh</h2>
+    <div class="playlist">
+
+      <div class="song-card" onclick="playSong('the legend of shushan.mp3')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ6Fdch-Bupfza8sqwXHBqknRXcBhRrt98DA&s" class="cover" alt="The Legend of Shushan" />
+        <h3>The Legend of Shushan</h3>
+        <p>Tsai Chih chim</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('dil mein chhupa lungaa.mp3')">
+        <img src="https://stat4.bollywoodhungama.in/wp-content/uploads/2016/11/PE1A3916-iloveimg-converted.jpg" class="cover" alt="Dil mein chuppa lunga" />
+        <h3>Dil Mein Chhuppa Lungaa</h3>
+        <p>Arman Malik</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('Oo Antava Oo Oo Antava.mp3')">
+        <img src="https://i.pinimg.com/736x/15/c4/9f/15c49f84e372b4e44a53f38505d1123a.jpg" class="cover" alt="oo antava mawa" />
+        <h3>Oo Antava Mawa</h3>
+        <p>Indravathi Chauhan</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('dil maang raha hai.mp3')">
+        <img src="https://i.ytimg.com/vi/REkoSjNhvUI/maxresdefault.jpg" class="cover" alt="Dil Maang Raha" />
+        <h3>Dil Maang Raha</h3>
+        <p>Yasser Desai</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('tum todo na.mp3')">
+        <img src="https://i.scdn.co/image/ab67616d0000b273a4686f3b95e096ba4ce53f83" class="cover" alt="Tum todo na" />
+        <h3>Tum Todo Na</h3>
+        <p>Ash King</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://c.saavncdn.com/868/Ek-Tha-Tiger-Hindi-2012-20190329150659-500x500.jpg" class="cover" alt="saiyaara" />
+        <h3>Saiyaara</h3>
+        <p>Mohit Chauhan</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('sleepless princess.mp3')">
+        <img src="https://i.pinimg.com/736x/13/dd/67/13dd67c9915c72775e94ec4e96db52cc.jpg" class="cover" alt="Sleepless Princess" />
+        <h3>Sleepless Princess</h3>
+        <p>Yu Kewei n Henry Huo</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('love better than immortality.mp3')">
+        <img src="https://m.media-amazon.com/images/M/MV5BYTlhMzk5MWUtYzU2ZS00NjA1LWIyZDYtNDVmMjViZDcwNjk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" class="cover" alt="Love better than Immortality" />
+        <h3>Love better than Immortality</h3>
+        <p>Li Hongyi</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('gank ur heart.mp3')">
+        <img src="https://bitsyfanyi.wordpress.com/wp-content/uploads/2020/05/gank07-e1590900007307.jpg?w=840" class="cover" alt="Gank ur heart" />
+        <h3>Gank Ur Heart</h3>
+        <p>Wang Yi Bo</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="main-content">
+    <!-- <h1>Welcome to Spotify</h1> -->
+    <h2>Recently played</h2>
+    <div class="playlist">
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://m.media-amazon.com/images/M/MV5BMDFjNGZhZTgtYjg1MS00ZTc1LThiMTEtOTdmNTRlMzNlNGFkXkEyXkFqcGc@._V1_.jpg" class="cover" alt="bekhayali" />
+        <h3>Bekhayali</h3>
+        <p>Arijit Singh</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('Evarevaro.mp3')">
+        <img src="https://a10.gaanacdn.com/gn_img/albums/Oxd3xP3gVY/d3xDBeXD3g/size_m_1712053128.jpg" class="cover" alt="Evarevaro" />
+        <h3>"Evarevaro"</h3>
+        <p>Vishal Mishra</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://a10.gaanacdn.com/gn_img/song/6Zxb2r7b9w/xb2kGyPOK9/size_m_1596276066.webp" class="cover" alt="Dil Ko Rafu Karr Lei" />
+        <h3>Dil Ko Karaar Aaya</h3>
+        <p>Yasser Desai</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('ippatikinka.mp3')">
+        <img src="https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/df/a3/8a/dfa38a21-91cc-e348-48fb-29de4a666252/cover.jpg/1440x1440bb.jpg" class="cover" alt="Ippatikinka" />
+        <h3>Ippatikinka</h3>
+        <p>Suchitra</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://images.indianexpress.com/2014/12/baby-dol.jpg?w=350" class="cover" alt="baby doll" />
+        <h3>Baby Doll</h3>
+        <p>Kanika Kapoor</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://m.media-amazon.com/images/M/MV5BMzdjOTZlYWYtNmQ3MC00NDFmLWE5NzctMDE2YjU5NGI1N2Q4XkEyXkFqcGc@._V1_.jpg" class="cover" alt="blue eyes" />
+        <h3>Blue Eyes</h3>
+        <p>Honey Singh</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://c.saavncdn.com/244/Manmadha-Telugu-2005-20180718-500x500.jpg" class="cover" alt="manmadhan" />
+        <h3>Manmadhan</h3>
+        <p>K.S.Chitra</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://m.media-amazon.com/images/M/MV5BMWY2NTJiOGYtYjIzNS00NzJiLWIzNmItYWQxYTQyNmVkOWEzXkEyXkFqcGc@._V1_.jpg" class="cover" alt="dilbar" />
+        <h3>Dilbar</h3>
+        <p>Neha Kakkar</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('chuttamalle.mp3')">
+        <img src="https://c.saavncdn.com/411/Chuttamalle-From-Devara-Part-1-Telugu-2024-20240805181008-500x500.jpg" class="cover" alt="chuttamalle " />
+        <h3>Chuttamalle </h3>
+        <p>Anirudh Ravichander</p>
+      </div>
+
+    </div>
+  </div>  
+
+  <!-- Section 3 -->
+  <div class="main-content">
+    <!-- <h1>Welcome to Spotify</h1> -->
+    <h2>Pakistan OST</h2>
+    <div class="playlist">
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://a10.gaanacdn.com/gn_img/albums/2lV3d1WRgB/V3d6Za9EbR/size_m.jpg" class="cover" alt="Meem Se Mohabbat " />
+        <h3>Meem Se Mohabbat</h3>
+        <p>Asim Azhar</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i1.sndcdn.com/artworks-0VyzkGvo6E2OqC3z-yC2vww-t500x500.jpg" class="cover" alt="Mujhe Pyaar Hua tha " />
+        <h3>Mujhe Pyaar Hua tha</h3>
+        <p>Kaifi Khalil</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i1.sndcdn.com/artworks-3XHC11qtkEZ4UaLn-j4o5lA-t1080x1080.jpg" class="cover" alt="Dil Hi Tou Hai " />
+        <h3>Dil Hi Tou Hai</h3>
+        <p>Hassan Hayat Khan</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL2LBSWORbweWe4DhMdpV93936GugLuKlm-InUg9yJpxj8JbQqO2K-QLFhubr0GKTAzfc&usqp=CAU" class="cover" alt="zindagi " />
+        <h3>Zindagi</h3>
+        <p>Ali Ansari</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoZCA9lMvgpLR_7tEcchWQ1B9YG_dzJLvJ3A&s" class="cover" alt="Tera bin " />
+        <h3>Tera Bin</h3>
+        <p>Yumna Zaidi </p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/dc/04/a3dc04b3-38fb-8603-475b-2d7afe07fc85/810084818060.jpg/400x400bb.webp" class="cover" alt="ibadat " />
+        <h3>Ibadat</h3>
+        <p>Azaan Sami Khan</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://hum.tv/wp-content/uploads/2024/05/JAFAA-OST-A.jpg" class="cover" alt="Jafaa " />
+        <h3>Jafaa </h3>
+        <p>Shafqat Amanat Ali </p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i1.sndcdn.com/artworks-g2BqAIry4L5pMSEG-JO4vHg-t500x500.jpg" class="cover" alt="Pasoori" />
+        <h3>Pasoori</h3>
+        <p>Ali Sethi and Shae Gill</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrHAiATKx-FozMo7OY6BooOP9wB8uW-MS55w&s" class="cover" alt="Sukoon" />
+        <h3>Sukoon</h3>
+        <p>Ahsan Khan</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Section 4  -->
+  <div class="main-content">
+    <h2>Jubin Nautiyal</h2>
+    <div class="playlist">
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_K32tHeb17mbm6R2kKdWILxf9R7tcaM7YyA&s" class="cover" alt="Bedardi se pyar ka" />
+        <h3>Bedardi se pyar ka</h3>
+        <!-- <p>Jubin Nautiyal</p> -->
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://resize.indiatv.in/resize/newbucket/1200_-/2021/08/jubin-1629769588.jpg" class="cover" alt="Khushi Jab Bhi Teri" />
+        <h3>Khushi Jab Bhi Teri</h3>
+        <!-- <p>Jubin Nautiyal</p> -->
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://c.saavncdn.com/849/Chaudhary-Hindi-2023-20230124183737-500x500.jpg" class="cover" alt="Chaudhary" />
+        <h3>Chaudhary</h3>
+        <!-- <p>Jubin Nautiyal</p> -->
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://c.saavncdn.com/933/Manike-From-Thank-God-Hindi-2022-20220920201002-500x500.jpg" class="cover" alt="manike" />
+        <h3>Manike</h3>
+        <!-- <p>Jubin Nautiyal</p> -->
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8w0aTsFrwD1nbgWYpMPUqKUJMjtDMamQKBg&s" class="cover" alt="Lut Gaye" />
+        <h3>Lut Gaye</h3>
+        <!-- <p>Jubin Nautiyal</p> -->
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmupetv-lRMJ-F_oSFsoaDgYZ62QDMlowCQ&s" class="cover" alt="Barsaat Ki Dhun" />
+        <h3>Barsaat Ki Dhun</h3>
+        <!-- <p>Jubin Nautiyal</p> -->
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i1.sndcdn.com/artworks-5d9aHQSopXbD2OXz-ojY3eA-t500x500.jpg" class="cover" alt="Raataan Lambiyan" />
+        <h3>Raataan Lambiyan</h3>
+        <!-- <p>Jubin Nautiyal</p> -->
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://c.saavncdn.com/259/Humnava-Mere-Hindi-2018-20180522-500x500.jpg" class="cover" alt="Humnava Mere" />
+        <h3>Humnava Mere</h3>
+        <!-- <p>Jubin Nautiyal</p> -->
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://hindi2.djpunjab.app/cover/lIFA8E2Pvso152Z_b6NxEA==/dil-galti-kar-baitha-hai-feat.-mouni-roy--cover-image.webp" class="cover" alt="Dil Galti Kar Baitha Ha" />
+        <h3>Dil Galti Kar Baitha Ha</h3>
+        <!-- <p>Jubin Nautiyal</p> -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Section 5  -->
+  <div class="main-content">
+    <h2>Kdrama OST</h2>
+    <div class="playlist">
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://images.saymedia-content.com/.image/t_share/MTc2MjQ5MTgzMTIzMjg1NDE3/why-goblin-the-lonely-great-god-is-too-addictive.jpg" class="cover" alt="Stay With Me" />
+        <h3>Stay With Me</h3>
+        <p>EXO's Chanyeol n Punch</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i1.sndcdn.com/artworks-000158003209-6v3ol5-t500x500.jpg" class="cover" alt="Everytime" />
+        <h3>Everytime</h3>
+        <p>Mad Clown</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu9vtGr6GTUpnLmC4YRdl4vLT5Bs8WCTj49H3ZM4Re1E7f5vDMlBeC7I2CtH58gzM6RwI&usqp=CAU" class="cover" alt="way home" />
+        <h3>Way Home</h3>
+        <p>Kim Soo-hyun</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8483bb7b9bdcddb1c1c25f49a7" class="cover" alt="You're Cold" />
+        <h3>You're Cold</h3>
+        <p>Heize</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://0.soompi.io/wp-content/uploads/2020/01/01193834/Itaewon-Class-1.jpg" class="cover" alt="Sweet Night" />
+        <h3>Sweet Night</h3>
+        <p>Gaho</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://images.squarespace-cdn.com/content/5825a915b8a79b9763414fde/1588586491162-D9MOQDXMJ02GG02L1FU6/Crash_Landing_on_You_main_poster.jpg?content-type=image%2Fjpeg" class="cover" alt="Here I Am Again" />
+        <h3>Here I'm Again</h3>
+        <p>Baek Ye-rin</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJe4QHwTmWLneWdxvnlWp6t6woNJRzi7uKLg&s" class="cover" alt="Love Virus" />
+        <h3>Love Virus</h3>
+        <p>Kihyun and SeolA</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://upload.wikimedia.org/wikipedia/en/7/76/True_Beauty_TV_series_poster.jpg" class="cover" alt="I'm Missing You" />
+        <h3>I'm Missing You</h3>
+        <p>Sunjae</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://static.sociofyme.com/thumb/115703557/115703557.jpg?imgsize=2117024&width=420&height=746&resizemode=76" class="cover" alt="True" />
+        <h3>True</h3>
+        <p>Yoari</p>
+      </div>
+
+    </div>
+  </div>  
+
+  <!-- Section 6  -->
+  <div class="main-content">
+    <h2>GMMTV OST</h2>
+    <div class="playlist">
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8489f2b6057f397fcd988ee7f7" class="cover" alt="Perfect 10 Liners" />
+        <h3>Perfect 10 Liners</h3>
+        <p>Book Kasidet</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaStMt1AV-iAHBaXbsyIhKGrCCkNVGEVZpNQ&s" class="cover" alt="Love in The Air" />
+        <h3>Love in The Air</h3>
+        <p>Boss Chaikamon</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d0000b27334e6188e639fee180a78b5d7" class="cover" alt="The Next Prince" />
+        <h3>The Next Prince</h3>
+        <p>Worachet Thanupongcharat</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://upload.wikimedia.org/wikipedia/en/8/8f/Dare_You_to_Death_GMMTV_Pilot_Poster.jpg" class="cover" alt="Dare You to Death" />
+        <h3>Dare You to Death</h3>
+        <p>Kelly Clarkson</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8450a76f5103432c4e06757a06" class="cover" alt="Ticket to Heaven" />
+        <h3>Ticket to Heaven</h3>
+        <p>Fourth Nattawat Jirochtikul</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d00001e026a464bddeefcd469a1b85e87" class="cover" alt="Top Form" />
+        <h3>Top Form</h3>
+        <p>Jnr Rasta</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://lyricstranslate.com/files/w8wxd_4c.jpg" class="cover" alt="Don't Say No" />
+        <h3>Don't Say No</h3>
+        <p>Seohyun</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.mydramalist.com/0wdQ5e_4f.jpg" class="cover" alt="Summer Night" />
+        <h3>Summer Night</h3>
+        <p>RGP</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://upload.wikimedia.org/wikipedia/en/5/5c/WeAre2024_poster.jpeg" class="cover" alt="We Are" />
+        <h3>We Are</h3>
+        <p>Russ Velasquez</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Section 7  -->
+  <div class="main-content">
+    <h2>Arijit Singh</h2>
+    <div class="playlist">
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d0000b2736404721c1943d5069f0805f3" class="cover" alt="Tum Hi Ho" />
+        <h3>Tum Hi Ho</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://c8.alamy.com/comp/P4APGK/original-film-title-rab-ne-bana-di-jodi-english-title-rab-ne-bana-di-jodi-film-director-aditya-chopra-year-2008-credit-yash-raj-films-album-P4APGK.jpg" class="cover" alt="Rab Ne Bana Di Jodi" />
+        <h3>Rab Ne Bana Di Jodi</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i1.sndcdn.com/artworks-qWKyYDcgkLOf1zz2-sdkfew-t500x500.jpg" class="cover" alt="Jhoome Jo Pathaan" />
+        <h3>Jhoome Jo Pathaan</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFaO8RtDkBMw_BOY7H9MZi9J_grE-_p64DaA&s" class="cover" alt="Heeriye" />
+        <h3>Heeriye</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i1.sndcdn.com/artworks-NHJvFSIUUVjJnmVw-FQvynA-t500x500.jpg" class="cover" alt="Chaleya" />
+        <h3>Chaleya</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://c.saavncdn.com/994/Tamasha-Hindi-2015-500x500.jpg" class="cover" alt="Agar Tum Saath Ho" />
+        <h3>Agar Tum Saath Ho</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d0000b273912f331969e4bd6aa77e9a9a" class="cover" alt="Satranga" />
+        <h3>Satranga</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://a10.gaanacdn.com/gn_img/song/kGxbnw0Ky4/xbn58m2VWy/size_m_1516001759.jpg" class="cover" alt="Galti Se Mistake" />
+        <h3>Galti Se Mistake</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d0000b2731563e3ab78422f323f54c57f" class="cover" alt="Bandeya Rey Bandeya" />
+        <h3>Bandeya Rey Bandeya</h3>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Section 8  -->
+  <div class="main-content">
+    <h2>BTS</h2>
+    <div class="playlist">
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://dispatch.cdnser.be/cms-content/uploads/2023/08/24/d5e08167-4d43-468a-8e55-6a05b5b41556.png" class="cover" alt="Seven" />
+        <h3>Seven</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d0000b273c07d5d2fdc02ae252fcd07e5" class="cover" alt="Dynamite" />
+        <h3>Dynamite</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d0000b27317db30ce3f081d6818a8ad49" class="cover" alt="Butter" />
+        <h3>Butter</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpJueo4zKvHCv5qI6_XhJnyjCy50dCgl30Fw&s" class="cover" alt="Attack on Bangtan" />
+        <h3>Attack on Bangtan</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d00001e023825e6d4d02e4b4c0cec7e1d" class="cover" alt="Boy With Luv" />
+        <h3>Boy With Luv</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84172baf716e5f3e8cf296d84e" class="cover" alt="My Universe" />
+        <h3>My Universe</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d0000b2731fd0a8fc28b2a0a5d9cdc6c6" class="cover" alt="Spring Day" />
+        <h3>Spring Day</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d0000b273ab9433cc4b9cda9431be879a" class="cover" alt="Just One Day" />
+        <h3>Just One Day</h3>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.scdn.co/image/ab67616d0000b2738bd5d941f9ced8e7f9c60dd4" class="cover" alt="Blood Sweat & Tears" />
+        <h3>Blood Sweat & Tears</h3>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Section 9  -->
+  <div class="main-content">
+    <h2>Thailand's Best</h2>
+    <div class="playlist">
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i1.sndcdn.com/artworks-ZoF4Jg2uwvdlLkQ4-HRtzKw-t500x500.jpg" class="cover" alt="F4 Thailand: Boys Over Flowers" />
+        <h3>F4 Thailand: Boys Over Flowers</h3>
+        <p>Nani Hirunkit</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://upload.wikimedia.org/wikipedia/en/2/28/Oh_My_Boss_2021_Official_Poster.png" class="cover" alt="Oh My Boss" />
+        <h3>Oh My Boss</h3>
+        <p>Hideakira Kimura</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.mydramalist.com/0DEDe_4f.jpg" class="cover" alt="The Curse of Saree" />
+        <h3>The Curse of Saree</h3>
+        <p>Phakin Khamwilaisak</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.ebayimg.com/images/g/KFkAAOSwQXVmTCJ7/s-l1200.jpg" class="cover" alt="Praomook" />
+        <h3>Praomook</h3>
+        <p>Pon Nawasch Phupantachsee</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://i.mydramalist.com/jol5d_4f.jpg" class="cover" alt="I Need Romance" />
+        <h3>I Need Romance</h3>
+        <p>Phanuroj Chalermkijporntavee</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://m.media-amazon.com/images/M/MV5BMWY4NzYzYmItZGVkYi00ZTM3LWFjZjktNGMzMWU3ZjRlMThmXkEyXkFqcGc@._V1_.jpg" class="cover" alt="Khluen Cheewit" />
+        <h3>Khluen Cheewit</h3>
+        <p>Ying Wunwai</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://m.media-amazon.com/images/M/MV5BZWI2NmE4MWItMWQ3NS00M2VjLWE0MjktN2I0Nzg4OWZlMjgyXkEyXkFqcGc@._V1_.jpg" class="cover" alt="Classic Again" />
+        <h3>Classic Again</h3>
+        <p>Thitipoom Techaapaikhun</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://cdn-fastly.parrotanalytics.com/images/poster-hyphen/fafaea42-c0e0-4386-a0a5-986966d74fc1.jpg" class="cover" alt="Oxygen The Series" />
+        <h3>Oxygen The Series</h3>
+        <p>Supanut Lourhaphanich</p>
+      </div>
+
+      <div class="song-card" onclick="playSong('assets/images/music-cover.jpg')">
+        <img src="https://m.media-amazon.com/images/M/MV5BNGZlNmZlNGItMTM3My00ZDQ3LWExYjAtNTgwY2FmYWQ0MDNiXkEyXkFqcGc@._V1_.jpg" class="cover" alt="Beauty Newbie" />
+        <h3>Beauty Newbie</h3>
+        <p>Metas Opas-iamkajorn</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Section 10  -->
+  <div class="main-content">
+    <h2>BTS</h2>
+    <div class="playlist">
+
+    </div>
+  </div>
+
+  <div class="music-player">
+    <audio id="audio-player" controls autoplay></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
